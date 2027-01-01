@@ -1,0 +1,33 @@
+DOCUMENT ID: IT-HR-003
+TITLE: Working Hours, Attendance and Hybrid Work
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR OPERATIONS
+
+1. Standard schedule
+The default office schedule is Monday to Friday, 9:30 AM to 6:30 PM, including a one-hour meal break. The normal planning expectation is 40 working hours per week. Client support, shift, on-call and project schedules may differ and must be confirmed by the manager.
+
+2. Attendance
+Employees must record attendance using the approved company attendance system. Employees should check their attendance entries regularly and raise missing punches or incorrect entries within three working days of noticing the issue.
+
+3. Late arrival and early departure
+Employees should inform their manager as soon as practicable if they expect to arrive late or leave early. Repeated attendance concerns may be discussed by the manager and HR. No automatic salary deduction or disciplinary consequence should be inferred from this document.
+
+4. Breaks
+Employees should take reasonable meal and rest breaks in accordance with their team schedule and applicable workplace requirements.
+
+5. Hybrid work
+The default planning model is three days at the assigned office and two days remote per week, subject to team, client, security and role requirements. The manager publishes the team's office days. Some roles may require full-time office or approved shift attendance.
+
+6. Remote work expectations
+Employees working remotely must be reachable during agreed core collaboration hours, attend scheduled meetings, protect company information, use approved devices and work from a location suitable for confidentiality. Public Wi-Fi should not be used for sensitive work unless an approved secure connection is active.
+
+7. Work-from-home exception
+A temporary exception must be requested from the manager in advance where possible. The manager records the decision and informs HR if the exception affects attendance records or an approved arrangement. The Copilot cannot approve remote work.
+
+8. Overtime and additional hours
+Employees must obtain manager approval before planned overtime or additional hours. Recording additional hours does not by itself establish eligibility for extra pay or time off; the applicable contract and HR-approved arrangement must be checked.
+
+9. Attendance correction workflow
+Employee submits correction with date, reason and supporting details in the HR portal. Manager reviews and approves or rejects. HR Operations updates the record where authorized. The employee checks the corrected entry.
+
+10. System outage
+If the attendance system is unavailable, employees should notify their manager and submit a correction request once service is restored. Managers should maintain a temporary team record without collecting unnecessary personal information.

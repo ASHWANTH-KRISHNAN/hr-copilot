@@ -1,0 +1,33 @@
+DOCUMENT ID: IT-HR-009
+TITLE: Grievance, Disciplinary and Anti-Harassment Process
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: EMPLOYEE RELATIONS
+
+1. Respectful workplace
+Harassment, bullying, discrimination, intimidation, retaliation and abusive conduct are not acceptable under this fictional policy.
+
+2. Raising a concern
+Employees may raise a concern with HR, their People Partner, a manager they trust or the designated internal committee where applicable. If the concern involves the employee's manager, the employee may bypass that manager and contact HR directly.
+
+3. Confidentiality
+Information is shared only with people who need it to assess and address the concern. Absolute confidentiality cannot be promised where a fair investigation or safety obligation requires limited disclosure.
+
+4. Non-retaliation
+Retaliation against a person who raises a concern or participates honestly in an investigation is prohibited. Suspected retaliation should be reported to HR.
+
+5. Investigation
+HR assesses the report, determines the appropriate route, preserves relevant records, speaks with relevant parties and documents findings. The Copilot must not investigate, judge credibility or identify an alleged offender.
+
+6. Anti-sexual-harassment
+Sexual harassment concerns must be routed promptly to the designated Internal Committee/appropriate statutory mechanism in accordance with applicable law and the company's approved POSH policy. The membership, contact details, statutory timelines and formal procedure are not specified in this fictional dataset; HR must provide the current approved policy. The Copilot must not replace the Internal Committee or provide legal conclusions.
+
+7. Disciplinary process
+Where misconduct is alleged, HR and authorized management review facts and follow the applicable policy and fair process. Possible outcomes depend on findings and circumstances. The Copilot must not predict an outcome.
+
+8. Emergency or immediate risk
+If someone is in immediate danger, contact local emergency services or on-site security first, then notify HR when safe.
+
+9. Anonymous reporting
+The availability and channel for anonymous reporting are not defined in this dataset. Ask HR for the current reporting options.
+
+10. Records
+Grievance and investigation records are highly restricted and must not be indexed in a general employee-facing vector database.

@@ -1,0 +1,27 @@
+DOCUMENT ID: IT-HR-014
+TITLE: Employee Dataset Data Dictionary
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR DATA GOVERNANCE
+
+Dataset file: employees_1000.txt
+Record count: 1,000 synthetic employee profiles.
+All names, IDs, departments, job titles, locations, joining dates, managers, employment types, work emails, salary figures, leave balances and statuses are generated fictional examples.
+
+FIELDS
+Employee ID: unique synthetic identifier in format IT0001 through IT1000.
+Name: synthetic full name.
+Department: fictional department.
+Job Title: fictional role.
+Location: fictional office.
+Employment Type: Permanent, Fixed-term, Probationary or Intern.
+Joining Date: fictional date in YYYY-MM-DD format.
+Manager ID: synthetic manager identifier; blank only for top-level leadership.
+Work Email: fictional example address using example.invalid; it is not deliverable.
+Annual CTC INR: synthetic annual cost-to-company amount for demonstration only.
+Leave Balance EL/CL/SL: synthetic balances; not live balances and not guaranteed entitlements.
+Status: Active, On Leave or Notice Period (synthetic snapshot).
+
+IMPORTANT PRIVACY DESIGN
+This employee file is intentionally a synthetic demo file. In production, do not embed all employee records into a shared vector index. Use a secured relational database or HRIS API for structured, frequently changing fields. Apply backend authorization and retrieve only the specific authorized record. Do not store real bank account numbers, government identity numbers, medical details or grievance narratives in this sample.
+
+DATA QUALITY
+Manager IDs are synthetic and generated within the same dataset. Some manager relationships are simplified for demonstration. The 1,000 records are not intended to model a real organization chart or actual compensation structure.

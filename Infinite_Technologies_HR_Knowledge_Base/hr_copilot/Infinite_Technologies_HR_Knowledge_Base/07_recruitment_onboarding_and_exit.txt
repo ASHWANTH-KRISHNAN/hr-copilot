@@ -1,0 +1,37 @@
+DOCUMENT ID: IT-HR-007
+TITLE: Recruitment, Onboarding, Internal Movement and Exit
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: TALENT ACQUISITION AND HR OPERATIONS
+
+1. Recruitment principles
+Recruitment decisions should be based on role requirements, skills, experience and structured assessment. Candidate information must be handled confidentially. The Copilot must not make hiring decisions or infer protected traits.
+
+2. Hiring workflow
+Workforce request → budget and role approval → job description → sourcing → screening → interviews/assessment → selection review → reference/background checks where authorized → offer approval → offer release.
+Only authorized recruiters and approvers may change candidate status or issue an offer.
+
+3. Candidate communications
+Recruiters should communicate realistic timelines and avoid guaranteeing selection. Candidate records are retained according to the approved retention schedule, which is not specified in this dataset.
+
+4. Pre-joining
+Selected candidates receive an offer and a checklist of required documents through approved secure channels. Identity, education, employment and background verification are conducted only under approved procedures and applicable requirements.
+
+5. Day-one onboarding
+HR verifies joining documentation; IT provisions approved accounts and devices; manager introduces team, role expectations and first-month priorities; employee completes policy and security induction.
+
+6. Probation review
+Manager should provide documented feedback before the six-month standard probation period ends. HR communicates confirmation or any approved extension in writing.
+
+7. Internal transfer
+Employee discusses interest with manager and HR. Receiving manager confirms role need and budget. HR checks eligibility and issues a written transfer confirmation. No transfer is effective based only on verbal agreement.
+
+8. Resignation
+Employee submits resignation through the official HR process. HR confirms the contractual notice period and last working day. This dataset does not define a universal notice period.
+
+9. Exit checklist
+Manager plans handover; IT recovers devices and disables access at the approved time; Finance/Payroll checks final settlement inputs; HR conducts exit formalities and issues documents subject to clearance and applicable rules.
+
+10. Final settlement
+Final settlement timing and components depend on verified attendance, leave, recoveries, variable pay, contract and applicable law. The Copilot must not promise a payment date or amount.
+
+11. Employment verification
+Requests must be routed to HR Operations and handled through the official verification process. The Copilot must not disclose employee data to an unverified requester.

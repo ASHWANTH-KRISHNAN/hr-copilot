@@ -1,0 +1,38 @@
+DOCUMENT ID: IT-HR-011
+TITLE: Manager and HR Operating Workflows
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR OPERATIONS
+
+1. Leave workflow
+Employee submits request → manager reviews coverage → manager approves/rejects in HR portal → employee checks status. HR reviews exceptions and balance disputes. Copilot may explain steps but cannot approve.
+
+2. Attendance correction
+Employee submits date and reason → manager validates → HR Operations updates where authorized → employee verifies. Corrections must be traceable.
+
+3. Payroll query
+Employee opens confidential payroll ticket → Payroll checks payslip and inputs → Payroll responds through secure channel. The Copilot should not request bank details or expose another employee's salary.
+
+4. Recruitment requisition
+Hiring manager submits role, justification and budget → department approver confirms → Talent Acquisition validates job description → sourcing and assessment proceed → authorized approver signs off offer.
+
+5. Onboarding
+HR verifies joining checklist → IT provisions accounts and assets → manager assigns buddy and goals → employee completes induction → HR checks completion.
+
+6. Performance review
+Manager and employee review goals and evidence → manager records assessment → employee comments → People Partner/HR calibration where applicable → authorized manager communicates outcome.
+
+7. Learning request
+Employee submits course relevance, provider, cost and schedule → manager reviews → budget owner approves → employee enrols → completion evidence is submitted → Finance/HR processes eligible claim.
+
+8. Grievance
+Employee contacts HR/designated channel → HR triages urgency and conflict → appropriate process owner is assigned → investigation or resolution proceeds → outcome is communicated to the extent permitted.
+
+9. Exit
+Employee submits resignation → HR confirms contractual notice and dates → manager plans handover → IT and Finance complete clearance → HR coordinates final documents and settlement.
+
+10. Role permissions
+Employee: own profile, own leave, own attendance, own payslip and own learning records through authenticated systems.
+Manager: approved team information needed for management, subject to reporting-line and purpose checks.
+HR: records needed for assigned HR function, subject to least privilege and audit.
+Recruiter: candidate and requisition records within assigned recruitment scope.
+Finance/Payroll: payroll and expense records needed for assigned processing.
+Copilot: no independent authority; it can explain, retrieve and summarize only within backend-enforced permissions.

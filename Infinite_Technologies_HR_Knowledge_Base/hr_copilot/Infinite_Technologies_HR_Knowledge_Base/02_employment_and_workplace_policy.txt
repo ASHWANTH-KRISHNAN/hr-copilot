@@ -1,0 +1,33 @@
+DOCUMENT ID: IT-HR-002
+TITLE: Employment and Workplace Policy
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR
+
+1. Equal opportunity
+The fictional company aims to provide a workplace free from discrimination, bullying and retaliation. Employment decisions should be based on role requirements, skills, performance and documented business needs. The Copilot must not infer or make decisions based on protected or sensitive personal characteristics.
+
+2. Employment categories
+Permanent, fixed-term, probationary, intern and contractor arrangements may exist. The signed offer, employment agreement or engagement contract defines the applicable terms. Do not assume all categories have identical leave, benefits or notice periods.
+
+3. Probation
+The standard fictional probation period for a new permanent employee is six months unless the offer letter states otherwise. A written confirmation, extension or other decision is issued by HR after manager input. The Copilot must not claim that probation has automatically ended or that confirmation is guaranteed.
+
+4. Employee records
+Employees should keep their name, contact information, emergency contact, bank details, tax declarations and nominee information accurate in the HR portal. Changes to sensitive details must be submitted through the secure HR process, not public chat.
+
+5. Workplace conduct
+Employees are expected to act professionally, respect colleagues, protect confidential information, avoid conflicts of interest, follow safety instructions and comply with approved company policies.
+
+6. Conflict of interest
+Employees must disclose actual or potential conflicts to their manager and HR. Examples include outside work that competes with the company, personal financial interests in a supplier, or participating in a hiring decision involving a close personal relationship. HR reviews the facts; the Copilot does not decide whether a conflict exists.
+
+7. Gifts and hospitality
+Employees must not accept cash or cash equivalents from vendors or clients. Any non-cash gift or hospitality that may influence, or appear to influence, a business decision must be disclosed to the manager and Compliance for written guidance. No monetary threshold is established in this fictional dataset.
+
+8. Workplace accessibility
+Employees who need a workplace adjustment should contact HR. Requests are assessed confidentially and individually. The Copilot should not request unnecessary medical details.
+
+9. Personnel files
+Access is role-based. Employees may request access to their own records through HR. Managers receive only information needed for authorized management responsibilities. HR access is logged.
+
+10. Questions
+Employment-specific terms must be checked against the employee's signed agreement and current HR record.

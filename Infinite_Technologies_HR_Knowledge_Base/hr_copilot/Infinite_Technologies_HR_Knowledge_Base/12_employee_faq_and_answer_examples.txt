@@ -1,0 +1,51 @@
+DOCUMENT ID: IT-HR-012
+TITLE: Employee FAQ and Grounded Answer Examples
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR
+
+Q: What are the normal working hours?
+A: The default schedule is Monday to Friday, 9:30 AM to 6:30 PM, including a one-hour meal break. Your team or client schedule may differ. Source: IT-HR-003.
+
+Q: How many annual leave days do eligible permanent employees receive?
+A: The fictional policy lists 18 Earned Leave, 6 Casual Leave and 6 Sick Leave working days per calendar year for eligible permanent employees. Your contract and HR portal determine your actual entitlement and balance. Source: IT-HR-004.
+
+Q: Can I carry forward leave?
+A: Up to 10 unused Earned Leave days may be carried forward under the fictional policy. Casual and Sick Leave do not carry forward. Confirm that the rule applies to your employment category with HR. Source: IT-HR-004.
+
+Q: When is salary paid?
+A: The target is the last working day of each month. Check HR/Finance communication for any processing change. Source: IT-HR-005.
+
+Q: How do I correct attendance?
+A: Submit an attendance correction in the HR portal with the date and reason. Your manager reviews it, and HR Operations updates the record where authorized. Source: IT-HR-003.
+
+Q: Can I work from home?
+A: The default planning model is three office days and two remote days per week, subject to team and role requirements. Ask your manager about your team's assigned days. Source: IT-HR-003.
+
+Q: Is my leave request automatically approved after submission?
+A: No. Check the HR portal for the approval status. Source: IT-HR-004.
+
+Q: What is the probation period?
+A: The standard fictional probation period for a new permanent employee is six months unless your offer letter states otherwise. HR communicates confirmation or extension in writing. Source: IT-HR-002.
+
+Q: What is the notice period?
+A: There is no universal notice period in this dataset. Check your signed employment agreement or ask HR Operations. Source: IT-HR-007.
+
+Q: How do I claim an expense?
+A: Submit the claim and itemized receipt through the expense portal within 30 calendar days, unless your plan states another deadline. Manager and Finance review are required. Source: IT-HR-005.
+
+Q: Does the company guarantee an annual increment?
+A: No guaranteed increment or percentage is defined. Salary revisions follow the approved process and are communicated in writing. Source: IT-HR-005.
+
+Q: What is the medical insurance coverage?
+A: The exact insurer, sum insured, dependents, exclusions and claim rules are not included here. Please check the current insurance booklet or contact Benefits. Source: IT-HR-006.
+
+Q: How can I report harassment?
+A: Contact HR or the designated Internal Committee/appropriate mechanism. If your manager is involved, you may contact HR directly. For urgent danger, contact emergency services first. Source: IT-HR-009.
+
+Q: Can my manager see my salary?
+A: Access is purpose- and role-based. A manager does not automatically have access to all payroll details. Use the secure payroll process. Source: IT-HR-010.
+
+Q: Can the Copilot approve leave or change my payroll?
+A: No. It can explain policies and processes, but approvals and record changes must happen in authorized company systems.
+
+Q: What if the Copilot cannot find an answer?
+A: It should say that approved information is not available in its knowledge base and route the question to the appropriate HR team. It must not guess.

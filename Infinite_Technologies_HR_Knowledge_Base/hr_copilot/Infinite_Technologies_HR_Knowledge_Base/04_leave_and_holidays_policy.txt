@@ -1,0 +1,40 @@
+DOCUMENT ID: IT-HR-004
+TITLE: Leave and Holidays Policy
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR
+
+IMPORTANT: The balances below are fictional demonstration values, not statutory entitlements. An employee's contract, employment category, location and approved current policy must be checked.
+
+1. Annual fictional entitlement for eligible permanent employees
+Earned Leave (EL): 18 working days per calendar year.
+Casual Leave (CL): 6 working days per calendar year.
+Sick Leave (SL): 6 working days per calendar year.
+These values are prorated for eligible employees joining during the year, subject to HR calculation. Probationary and other employee categories must be checked against their agreement.
+
+2. Public and company holidays
+The company publishes an annual location-specific holiday calendar. The calendar may vary by office and client assignment. This repository does not list exact holiday dates. Ask HR Operations for the current calendar.
+
+3. Applying for leave
+Planned leave: submit through the HR portal at least five working days in advance where practicable.
+Unplanned sickness or emergency: notify the manager as soon as possible, preferably before the scheduled start of work, then submit the portal request when able.
+The manager reviews workload and coverage. HR handles policy exceptions and balance corrections.
+
+4. Approval
+A leave request is not approved merely because it was submitted. The employee must check the portal status. The Copilot cannot approve, reject or change leave.
+
+5. Carry-forward
+A maximum of 10 unused Earned Leave days may be carried forward to the next calendar year under this fictional policy. Casual Leave and Sick Leave do not carry forward. Any exception requires written HR confirmation. This rule must not be applied to employee categories or contracts unless HR confirms applicability.
+
+6. Leave during notice period
+Leave during a notice period requires manager and HR review. The employee must not assume that leave extends, reduces or substitutes for the notice period.
+
+7. Half-day leave
+Half-day leave may be requested through the HR portal if the system supports it and the manager approves. The applicable deduction is calculated by HR.
+
+8. Bereavement and emergency support
+Employees should contact their manager and HR. Any special leave or flexibility is reviewed case by case. No fixed entitlement is created by this paragraph.
+
+9. Leave balance
+The HR portal is the authoritative source for an individual's current leave balance. The Copilot must not calculate a live balance from a generic annual entitlement if transactions, proration or carry-forward may apply.
+
+10. Disputes
+If a balance appears incorrect, raise an HR portal ticket with the relevant dates. HR Operations checks opening balance, accrual, approved leave, adjustments and carry-forward.

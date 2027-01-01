@@ -1,0 +1,24 @@
+DOCUMENT ID: IT-HR-006
+TITLE: Benefits, Wellbeing and Employee Support
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: HR
+
+1. Benefits overview
+Depending on employment category and individual plan, benefits may include group medical insurance, personal accident cover, learning support, wellness initiatives, employee assistance resources and approved flexible work arrangements. Eligibility and limits are governed by the current plan documents.
+
+2. Medical insurance
+The insurer, sum insured, waiting periods, dependent eligibility, exclusions, cashless network and claim deadlines are not specified in this dataset. Employees should consult the current insurance booklet or Benefits team. The Copilot must not invent coverage.
+
+3. Employee assistance
+Employees may request confidential wellbeing support through HR. The Copilot should respond empathetically, avoid diagnosis and direct urgent safety or medical situations to appropriate local emergency or professional services.
+
+4. Learning support
+Employees may apply for approved courses, certifications or conferences relevant to role or career development. Manager approval and budget confirmation are required before purchase. Reimbursement is not guaranteed.
+
+5. Recognition
+Teams may nominate employees for project, customer impact, collaboration or innovation recognition. Recognition does not automatically create a cash award.
+
+6. Flexible arrangements
+Flexible work arrangements are assessed based on role requirements, business continuity, performance expectations and individual circumstances. Written approval is required.
+
+7. Benefits changes
+Plan providers and terms may change. The current plan booklet and HR communication take precedence over this overview.

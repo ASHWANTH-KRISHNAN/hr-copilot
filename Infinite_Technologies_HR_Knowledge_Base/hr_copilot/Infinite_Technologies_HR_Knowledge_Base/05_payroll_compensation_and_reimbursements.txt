@@ -1,0 +1,36 @@
+DOCUMENT ID: IT-HR-005
+TITLE: Payroll, Compensation and Reimbursements
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: COMPENSATION AND BENEFITS
+
+1. Payroll cycle
+The fictional payroll month runs from the first to the last calendar day. Salary is normally credited on the last working day of the month. If a banking or processing issue occurs, HR/Finance communicates the revised date. This is a fictional target, not a guarantee.
+
+2. Salary components
+An employee's compensation may include basic pay, house rent allowance, flexible/special allowance, employer contributions and eligible variable pay. The signed compensation letter and payslip are authoritative. Components differ by employee.
+
+3. Payslips
+Payslips are available through the secure employee payroll portal. Employees should not share payslips or salary screenshots in public channels. For a missing payslip, raise a confidential payroll ticket.
+
+4. Deductions and tax
+Deductions may include applicable statutory contributions, tax withholding, employee-authorized deductions and recoveries. Exact treatment depends on current law, declarations and individual circumstances. The Copilot must not calculate tax liability or assert statutory rates from this fictional dataset.
+
+5. Salary revision
+Salary revisions are based on approved company processes, role, performance, market and budget considerations. No annual increment or minimum percentage is guaranteed. HR communicates approved changes in writing.
+
+6. Variable pay
+Variable pay, incentive or bonus eligibility is defined by the relevant plan and individual letter. Do not infer eligibility or payout from job title or performance rating alone.
+
+7. Reimbursements
+Business expenses must be necessary, reasonable, supported by itemized receipts and approved under the applicable expense category. Submit claims through the expense portal within 30 calendar days of the expense unless the plan states another deadline.
+
+8. Claim workflow
+Employee submits claim and receipt. Manager validates business purpose. Finance checks documentation and policy. Approved claims are processed in the next available reimbursement cycle. Rejected claims should include a reason or route for clarification.
+
+9. Travel expenses
+Business travel must be approved before booking unless an emergency exception is documented. Travel class, hotel limits and per-diem values are not specified here; consult the current travel policy and approval record.
+
+10. Payroll discrepancy
+Employee raises a confidential ticket with pay period and a description of the discrepancy. Do not include bank account numbers in chat. Payroll team checks attendance inputs, approved leave, one-time payments, deductions and bank processing.
+
+11. Bank detail change
+Use the secure HR portal and follow identity verification. Never send bank details to the Copilot or a general team channel.

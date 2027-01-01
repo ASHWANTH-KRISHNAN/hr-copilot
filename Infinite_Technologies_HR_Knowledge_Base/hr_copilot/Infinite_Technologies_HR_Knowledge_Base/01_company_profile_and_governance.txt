@@ -1,0 +1,38 @@
+DOCUMENT ID: IT-HR-001
+TITLE: Company Profile and HR Governance
+VERSION: 1.0
+EFFECTIVE DATE: 01 January 2026
+OWNER: Human Resources
+ACCESS: All authenticated users
+
+1. Company overview
+Infinite Technologies Pvt. Ltd. is a fictional Indian technology services company with 1,000 fictional employees. It delivers software engineering, cloud operations, data engineering, AI solutions, cybersecurity and business technology support.
+
+2. Fictional locations
+Head office: Coimbatore, Tamil Nadu.
+Other offices: Chennai, Bengaluru, Hyderabad and Pune.
+The office address, contact details and location-specific facilities are intentionally not specified. Users must contact HR Operations for current site information.
+
+3. Departments
+Engineering; AI and Data; Cloud and DevOps; Cybersecurity; Product and Design; Quality Engineering; Project and Delivery Management; Sales and Business Development; Finance; Human Resources; Legal and Compliance; IT Support; Administration; Customer Success.
+
+4. Employee groups
+Employees may be permanent, fixed-term, probationary, interns or approved contractors. Contractual terms are governed by the signed agreement and cannot be inferred from general policy.
+
+5. HR service ownership
+HR Operations: employee records, letters, onboarding, attendance corrections and HR portal support.
+Talent Acquisition: recruitment, offers and candidate communications.
+Compensation and Benefits: payroll inputs, salary structures, reimbursements and benefit administration.
+People Partners: manager consultation, performance and employee relations.
+Learning and Development: training, certifications and learning programmes.
+Employee Relations: grievances, investigations and disciplinary process.
+Information Security and IT: account access, devices and security incidents.
+
+6. Authority and policy hierarchy
+The signed employment agreement and approved policy version applicable to the employee take precedence over general examples in this dataset. Applicable law takes precedence over company policy. HR must confirm conflicts or exceptions in writing. The Copilot cannot approve exceptions.
+
+7. Document control
+HR owns this repository. Every production policy must have an owner, version, approval date, effective date, review date and access classification. Superseded documents must be removed from active retrieval or clearly marked obsolete.
+
+8. Contact route
+For HR questions, submit a request through the fictional HR Service Portal and select the relevant category. If the portal is unavailable, contact the assigned HR Business Partner through the employee's official company directory. No email address or phone number is fabricated in this dataset.

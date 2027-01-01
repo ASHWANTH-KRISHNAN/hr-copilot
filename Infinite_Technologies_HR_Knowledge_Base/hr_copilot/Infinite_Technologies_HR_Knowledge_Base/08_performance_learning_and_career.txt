@@ -1,0 +1,39 @@
+DOCUMENT ID: IT-HR-008
+TITLE: Performance, Learning and Career Development
+VERSION: 1.0 | EFFECTIVE: 01 January 2026 | OWNER: PEOPLE PARTNERS
+
+1. Performance cycle
+The fictional company uses two formal review checkpoints each year: a mid-year check-in and an annual review. Teams may conduct monthly one-to-ones and project feedback throughout the year.
+
+2. Goal setting
+Goals should be specific, measurable, relevant to role and time-bound. Employees and managers should agree on outcomes, measures, dependencies and review dates.
+
+3. Review dimensions
+Role outcomes; quality and reliability; customer/project impact; collaboration; communication; ownership; learning and improvement; and leadership behaviours where relevant.
+
+4. Ratings
+The fictional rating scale is:
+5 - Exceptional impact.
+4 - Exceeds expectations.
+3 - Meets expectations.
+2 - Partially meets expectations.
+1 - Does not meet expectations.
+A rating requires documented evidence and manager/HR review. The Copilot must not predict or assign ratings.
+
+5. Feedback
+Feedback should be timely, specific, respectful and focused on observable behaviour and outcomes. Employees may add comments or request a discussion through the review process.
+
+6. Performance improvement
+Where performance concerns exist, the manager should clarify expectations, evidence, support, milestones and review dates with HR guidance. No automatic disciplinary outcome follows from a rating.
+
+7. Learning
+Employees should maintain a development plan with role-relevant technical, business and behavioural skills. Learning options may include internal sessions, mentoring, approved courses, certifications and project assignments.
+
+8. Certification reimbursement
+Prior written manager approval and budget confirmation are required. Reimbursement terms depend on the applicable learning plan. No fixed reimbursement amount is defined here.
+
+9. Career movement
+Promotion and role changes depend on demonstrated capability, sustained impact, role availability, business need, budget and formal approval. Time in role alone does not guarantee promotion.
+
+10. Skills framework
+Teams may define skills by proficiency levels: Awareness, Basic, Working, Advanced and Expert. Role-specific skill matrices are maintained by the relevant department and are not included in this general dataset.
